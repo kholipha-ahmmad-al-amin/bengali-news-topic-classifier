@@ -1,0 +1,8 @@
+{
+  "category": "nlp",
+  "name": "bengali-news-topic-classifier",
+  "title": "Bengali News Topic Classifier",
+  "description": "Classifies Bengali news text into practical topic categories.",
+  "stack": "Python, scikit-learn, TF-IDF, Gradio",
+  "kind": "python"
+}
